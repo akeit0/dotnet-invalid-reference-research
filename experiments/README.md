@@ -2,7 +2,7 @@
 
 **実験ノート｜Windows x64 の .NET 10.0.14 CoreCLR と NativeAOT｜2026-12-13**
 
-[Zenn 本編の原稿](https://zenn.dev/akeit0/articles/dotnet-invalid-object-reference) · [資料一覧](../README.md) · [元の仮説](../tagged-reference.md) · [通常の参照を使う実験](ReferenceLab/README.md) · [小さい値の境界](../small-values.md) · [write barrier](../write-barriers.md) · [ソース調査](../sources.md)
+[Zenn 本編の原稿](https://zenn.dev/aakei/articles/dotnet-invalid-object-reference) · [資料一覧](../README.md) · [元の仮説](../tagged-reference.md) · [通常の参照を使う実験](ReferenceLab/README.md) · [小さい値の境界](../small-values.md) · [write barrier](../write-barriers.md) · [ソース調査](../sources.md)
 
 調査ノートはソースと仕様の照合が中心で、実行結果は限られていた。ここでは「`object` フィールドに通常の参照と bit 63 付きの静的データアドレスを同居させる」という案を実際の C# に置き換え、通常の GC 経路、weak handle、配列、HeapVerify で何が起きるかをプロセス単位で確かめた。
 

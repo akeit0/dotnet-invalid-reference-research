@@ -1,6 +1,6 @@
 # C# の object に不正な参照を格納したときの .NET GC の挙動
 
-**[Zenn 本編の原稿を読む](https://zenn.dev/akeit0/articles/dotnet-invalid-object-reference)**
+**[Zenn 本編の原稿を読む](https://zenn.dev/aakei/articles/dotnet-invalid-object-reference)**
 
 `object` フィールドの中身を整数のビット列 `1` にした。Windows x64 の .NET 10.0.14 では full GC の後も `1` が残り、HeapVerify を有効にすると同じ値でプロセスが終了した。本編では Mark phase と HeapVerify で参照先を読む条件を比較し、範囲外の値を扱う条件の環境差と、8 バイトに参照と値を収める試みの結論を整理する。
 
