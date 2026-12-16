@@ -53,3 +53,8 @@ dotnet run -c Release
 [移動先を EventPipe と照合する実験](experiments/MovementTrace/README.md)には別途 dotnet-trace を使う。
 
 通常の参照の実験と解説は macOS ARM64 の .NET 10.0.3 を基準にした。以前のタグ付き参照の調査は主に v10.0.14 のソースと Windows x64 のログに基づく。iOS シミュレータの結果と iPhone 実機での仮説も区別している。
+
+## ライセンス
+
+このリポジトリのコード、ログ、調査ノートは [CC0 1.0](LICENSE)（パブリックドメイン）で公開している。引用した `dotnet/runtime` のソースコードは .NET Foundation の MIT ライセンスに従う。
+
