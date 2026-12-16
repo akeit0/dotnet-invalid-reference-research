@@ -1,0 +1,11 @@
+.NET 10.0.12 iOS 27.0.0 Arm64 mono=False
+page=16384 maxGen=1 slotSize=16 containsRefs=True
+static=0x00000001067A7528 tagged=0x80000001067A7528
+0x0000000000000FFF belowPageUnsigned=True belowPageSigned=True
+0x0000000000001000 belowPageUnsigned=True belowPageSigned=True
+0x0000000000003FFF belowPageUnsigned=True belowPageSigned=True
+0x0000000000004000 belowPageUnsigned=False belowPageSigned=False
+0x80000001067A7528 belowPageUnsigned=False belowPageSigned=True
+parentGen=0 childGen=0->0 aliveAfterGen0=True sameChild=True childDataMoved=False sameBits=True
+arrayTypeMismatch=True
+PASS

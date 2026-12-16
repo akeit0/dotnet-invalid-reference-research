@@ -1,0 +1,187 @@
+.NET 10.0.3 osx-arm64 server=False maxGen=2
+local withoutKeepAlive=True withKeepAlive=True
+PASS
+Module:      0000000109be81e0
+Assembly:    ReferenceLab.dll
+Token:       0000000006000006
+MethodDesc:  0000000109bea820
+Name:        Program.LocalLastUse()
+JITTED Code Address: 0000000109b63ff0
+Module:      0000000109be81e0
+Assembly:    ReferenceLab.dll
+Token:       0000000006000007
+MethodDesc:  0000000109bea840
+Name:        Program.LocalKeepAlive()
+JITTED Code Address: 0000000109b640b8
+entry point 0000000109B63FF0
+Normal JIT generated code
+GC info 0000000109D3F670
+Pointer table:
+Prolog size: 0
+GS cookie: <none>
+PSPSym: <none>
+Generics inst context: <none>
+PSP slot: <none>
+GenericInst slot: <none>
+Varargs: 0
+Frame pointer: Fp
+Has tailcalls: 0
+Size of parameter area: 0
+Code size: ac
+Untracked: +Fp+28 +Fp+20 +Fp+18
+00000028 is a safepoint:  +X0
+00000029 is a safepoint:
+0000002a is a safepoint:
+0000002b is a safepoint:
+0000003c is a safepoint:  +X0
+0000003d is a safepoint:
+0000003e is a safepoint:
+0000003f is a safepoint:
+entry point 0000000109B640B8
+Normal JIT generated code
+GC info 0000000109D3F6D0
+Pointer table:
+Prolog size: 0
+GS cookie: <none>
+PSPSym: <none>
+Generics inst context: <none>
+PSP slot: <none>
+GenericInst slot: <none>
+Varargs: 0
+Frame pointer: Fp
+Has tailcalls: 0
+Size of parameter area: 0
+Code size: d0
+Untracked: +Fp+28 +Fp+20 +Fp+18
+00000028 is a safepoint:  +X0
+00000029 is a safepoint:
+0000002a is a safepoint:
+0000002b is a safepoint:
+0000003c is a safepoint:  +X0
+0000003d is a safepoint:
+0000003e is a safepoint:
+0000003f is a safepoint:
+; Assembly listing for method Program:LocalLastUse():bool (Tier0)
+; Emitting BLENDED_CODE for generic ARM64 on Apple
+; Tier0 code
+; fp based frame
+; partially interruptible
+; compiling with minopt
+
+G_M000_IG01:                ;; offset=0x0000
+            stp     fp, lr, [sp, #-0x30]!
+            mov     fp, sp
+            str     xzr, [fp, #0x28]
+            str     xzr, [fp, #0x20]
+            str     xzr, [fp, #0x18]
+
+G_M000_IG02:                ;; offset=0x0014
+            movz    x0, #0xD660
+            movk    x0, #0x9BE LSL #16
+            movk    x0, #1 LSL #32
+            mov     x1, #128
+            bl      CORINFO_HELP_NEWARR_1_VC
+            str     x0, [fp, #0x18]
+            movz    x0, #0x7790
+            movk    x0, #0x9DE LSL #16
+            movk    x0, #1 LSL #32
+            bl      CORINFO_HELP_NEWFAST
+            str     x0, [fp, #0x20]
+            ldr     x0, [fp, #0x20]
+            ldr     x1, [fp, #0x18]
+            movz    x2, #0x4DF8
+            movk    x2, #0x9DD LSL #16
+            movk    x2, #1 LSL #32
+            ldr     x2, [x2]
+            blr     x2
+            movz    x0, #0x74B0
+            movk    x0, #0x9B1 LSL #16
+            movk    x0, #1 LSL #32
+            ldr     x0, [x0]
+            blr     x0
+            movz    x1, #0x4C78
+            movk    x1, #0x9DD LSL #16
+            movk    x1, #1 LSL #32
+            ldr     x1, [x1]
+            blr     x1
+            add     x1, fp, #40
+            ldr     x0, [fp, #0x20]
+            movz    x2, #0x4E88
+            movk    x2, #0x9DD LSL #16
+            movk    x2, #1 LSL #32
+            ldr     x2, [x2]
+            ldr     wzr, [x0]
+            blr     x2
+
+G_M000_IG03:                ;; offset=0x00A4
+            ldp     fp, lr, [sp], #0x30
+            ret     lr
+
+; Total bytes of code 172
+
+; Assembly listing for method Program:LocalKeepAlive():bool (Tier0)
+; Emitting BLENDED_CODE for generic ARM64 on Apple
+; Tier0 code
+; fp based frame
+; partially interruptible
+; compiling with minopt
+
+G_M000_IG01:                ;; offset=0x0000
+            stp     fp, lr, [sp, #-0x30]!
+            mov     fp, sp
+            str     xzr, [fp, #0x28]
+            str     xzr, [fp, #0x20]
+            str     xzr, [fp, #0x18]
+
+G_M000_IG02:                ;; offset=0x0014
+            movz    x0, #0xD660
+            movk    x0, #0x9BE LSL #16
+            movk    x0, #1 LSL #32
+            mov     x1, #128
+            bl      CORINFO_HELP_NEWARR_1_VC
+            str     x0, [fp, #0x28]
+            movz    x0, #0x7790
+            movk    x0, #0x9DE LSL #16
+            movk    x0, #1 LSL #32
+            bl      CORINFO_HELP_NEWFAST
+            str     x0, [fp, #0x18]
+            ldr     x0, [fp, #0x18]
+            ldr     x1, [fp, #0x28]
+            movz    x2, #0x4DF8
+            movk    x2, #0x9DD LSL #16
+            movk    x2, #1 LSL #32
+            ldr     x2, [x2]
+            blr     x2
+            movz    x0, #0x74B0
+            movk    x0, #0x9B1 LSL #16
+            movk    x0, #1 LSL #32
+            ldr     x0, [x0]
+            blr     x0
+            movz    x1, #0x4C78
+            movk    x1, #0x9DD LSL #16
+            movk    x1, #1 LSL #32
+            ldr     x1, [x1]
+            blr     x1
+            add     x1, fp, #32
+            ldr     x0, [fp, #0x18]
+            movz    x2, #0x4E88
+            movk    x2, #0x9DD LSL #16
+            movk    x2, #1 LSL #32
+            ldr     x2, [x2]
+            ldr     wzr, [x0]
+            blr     x2
+            str     w0, [fp, #0x14]
+            ldr     x0, [fp, #0x28]
+            movz    x1, #0x4CF0
+            movk    x1, #0x9DD LSL #16
+            movk    x1, #1 LSL #32
+            ldr     x1, [x1]
+            blr     x1
+            ldr     w0, [fp, #0x14]
+            uxtb    w0, w0
+
+G_M000_IG03:                ;; offset=0x00C8
+            ldp     fp, lr, [sp], #0x30
+            ret     lr
+
+; Total bytes of code 208

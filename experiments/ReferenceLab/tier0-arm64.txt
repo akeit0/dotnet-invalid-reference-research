@@ -1,0 +1,124 @@
+; Assembly listing for method Program:LocalLastUse():bool (Tier0)
+; Emitting BLENDED_CODE for generic ARM64 on Apple
+; Tier0 code
+; fp based frame
+; partially interruptible
+; compiling with minopt
+
+G_M000_IG01:                ;; offset=0x0000
+            stp     fp, lr, [sp, #-0x30]!
+            mov     fp, sp
+            str     xzr, [fp, #0x28]
+            str     xzr, [fp, #0x20]
+            str     xzr, [fp, #0x18]
+
+G_M000_IG02:                ;; offset=0x0014
+            movz    x0, #0xD660
+            movk    x0, #0x7F9 LSL #16
+            movk    x0, #1 LSL #32
+            mov     x1, #128
+            bl      CORINFO_HELP_NEWARR_1_VC
+            str     x0, [fp, #0x18]
+            movz    x0, #0x7790
+            movk    x0, #0x819 LSL #16
+            movk    x0, #1 LSL #32
+            bl      CORINFO_HELP_NEWFAST
+            str     x0, [fp, #0x20]
+            ldr     x0, [fp, #0x20]
+            ldr     x1, [fp, #0x18]
+            movz    x2, #0x4DE0
+            movk    x2, #0x818 LSL #16
+            movk    x2, #1 LSL #32
+            ldr     x2, [x2]
+            blr     x2
+            movz    x0, #0x74B0
+            movk    x0, #0x7EC LSL #16
+            movk    x0, #1 LSL #32
+            ldr     x0, [x0]
+            blr     x0
+            movz    x1, #0x4C30
+            movk    x1, #0x818 LSL #16
+            movk    x1, #1 LSL #32
+            ldr     x1, [x1]
+            blr     x1
+            add     x1, fp, #40
+            ldr     x0, [fp, #0x20]
+            movz    x2, #0x4EA0
+            movk    x2, #0x818 LSL #16
+            movk    x2, #1 LSL #32
+            ldr     x2, [x2]
+            ldr     wzr, [x0]
+            blr     x2
+
+G_M000_IG03:                ;; offset=0x00A4
+            ldp     fp, lr, [sp], #0x30
+            ret     lr
+
+; Total bytes of code 172
+
+; Assembly listing for method Program:LocalKeepAlive():bool (Tier0)
+; Emitting BLENDED_CODE for generic ARM64 on Apple
+; Tier0 code
+; fp based frame
+; partially interruptible
+; compiling with minopt
+
+G_M000_IG01:                ;; offset=0x0000
+            stp     fp, lr, [sp, #-0x30]!
+            mov     fp, sp
+            str     xzr, [fp, #0x28]
+            str     xzr, [fp, #0x20]
+            str     xzr, [fp, #0x18]
+
+G_M000_IG02:                ;; offset=0x0014
+            movz    x0, #0xD660
+            movk    x0, #0x7F9 LSL #16
+            movk    x0, #1 LSL #32
+            mov     x1, #128
+            bl      CORINFO_HELP_NEWARR_1_VC
+            str     x0, [fp, #0x28]
+            movz    x0, #0x7790
+            movk    x0, #0x819 LSL #16
+            movk    x0, #1 LSL #32
+            bl      CORINFO_HELP_NEWFAST
+            str     x0, [fp, #0x18]
+            ldr     x0, [fp, #0x18]
+            ldr     x1, [fp, #0x28]
+            movz    x2, #0x4DE0
+            movk    x2, #0x818 LSL #16
+            movk    x2, #1 LSL #32
+            ldr     x2, [x2]
+            blr     x2
+            movz    x0, #0x74B0
+            movk    x0, #0x7EC LSL #16
+            movk    x0, #1 LSL #32
+            ldr     x0, [x0]
+            blr     x0
+            movz    x1, #0x4C30
+            movk    x1, #0x818 LSL #16
+            movk    x1, #1 LSL #32
+            ldr     x1, [x1]
+            blr     x1
+            add     x1, fp, #32
+            ldr     x0, [fp, #0x18]
+            movz    x2, #0x4EA0
+            movk    x2, #0x818 LSL #16
+            movk    x2, #1 LSL #32
+            ldr     x2, [x2]
+            ldr     wzr, [x0]
+            blr     x2
+            str     w0, [fp, #0x14]
+            ldr     x0, [fp, #0x28]
+            movz    x1, #0x4CA8
+            movk    x1, #0x818 LSL #16
+            movk    x1, #1 LSL #32
+            ldr     x1, [x1]
+            blr     x1
+            ldr     w0, [fp, #0x14]
+            uxtb    w0, w0
+
+G_M000_IG03:                ;; offset=0x00C8
+            ldp     fp, lr, [sp], #0x30
+            ret     lr
+
+; Total bytes of code 208

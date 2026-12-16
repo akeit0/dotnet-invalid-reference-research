@@ -1,0 +1,11 @@
+.NET 10.0.3 osx-arm64 server=False maxGen=2
+parentGen=2 oldGen=2 youngGen=0 collections=0
+table=0x1026FD438 firstSlot=0x14560A820 stride=2048
+number index=128 before=00 after=00
+null index=256 before=00 after=00
+old index=384 before=00 after=00
+young index=512 before=00 after=FF
+copy index=640 before=00 after=FF
+copyNull index=768 before=00 after=FF
+untouched index=896 before=00 after=00
+youngThenNull=FF

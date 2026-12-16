@@ -1,0 +1,11 @@
+.NET 10.0.3 macOS 27.2.1 Arm64 mono=False
+page=16384 maxGen=2 slotSize=16 containsRefs=True
+static=0x0000000102DA2B20 tagged=0x8000000102DA2B20
+0x0000000000000FFF belowPageUnsigned=True belowPageSigned=True
+0x0000000000001000 belowPageUnsigned=True belowPageSigned=True
+0x0000000000003FFF belowPageUnsigned=True belowPageSigned=True
+0x0000000000004000 belowPageUnsigned=False belowPageSigned=False
+0x8000000102DA2B20 belowPageUnsigned=False belowPageSigned=True
+parentGen=2 childGen=0->2 aliveAfterGen0=True sameChild=True childDataMoved=True sameBits=True
+arrayTypeMismatch=True
+PASS

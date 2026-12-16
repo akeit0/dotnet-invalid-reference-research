@@ -1,0 +1,23 @@
+.NET 10.0.3 osx-arm64 server=False maxGen=2
+small parentGen=2
+start bits=0x700000F798 child=0x700000F798 alive=True gen=0
+gen0  bits=0x700000F798 child=0x700000F760 alive=True gen=1
+full  bits=0x700000F798 child=0x700000F730 alive=True gen=2
+parentMoved=False
+large parentGen=2
+start bits=0x700000F848 child=0x700000F848 alive=True gen=0
+gen0  bits=0x700000F848 child=0x700000F810 alive=True gen=1
+full  bits=0x700000F848 child=0x700000F7E0 alive=True gen=2
+parentMoved=False
+pinned parentGen=2
+start bits=0x700000F850 child=0x700000F850 alive=True gen=0
+gen0  bits=0x700000F850 child=0x700000F810 alive=True gen=1
+full  bits=0x700000F850 child=0x700000F7E0 alive=True gen=2
+parentMoved=False
+bits-only parentGen=2
+gen0  bits=0x700000F878 child=0x0 alive=False gen=-1
+full  bits=0x700000F878 child=0x0 alive=False gen=-1
+parentMoved=False
+interior before=0x700000FBD2 after=0x700000FA92 moved=True
+local withoutKeepAlive=False withKeepAlive=True
+PASS

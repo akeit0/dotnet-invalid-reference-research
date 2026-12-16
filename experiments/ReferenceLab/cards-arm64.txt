@@ -1,0 +1,62 @@
+; Assembly listing for method Program+Cards:Number(Program+Entry[],int,nuint) (FullOpts)
+; Emitting BLENDED_CODE for generic ARM64 on Apple
+; FullOpts code
+; optimized code
+; fp based frame
+; partially interruptible
+; No PGO data
+
+G_M000_IG01:                ;; offset=0x0000
+            stp     fp, lr, [sp, #-0x10]!
+            mov     fp, sp
+
+G_M000_IG02:                ;; offset=0x0008
+            ldr     w3, [x0, #0x08]
+            cmp     w1, w3
+            bhs     G_M000_IG04
+            ubfiz   x1, x1, #4, #32
+            add     x1, x1, #16
+            add     x0, x0, x1
+            str     x2, [x0, #0x08]
+
+G_M000_IG03:                ;; offset=0x0024
+            ldp     fp, lr, [sp], #0x10
+            ret     lr
+
+G_M000_IG04:                ;; offset=0x002C
+            bl      CORINFO_HELP_RNGCHKFAIL
+            brk     #0
+
+; Total bytes of code 52
+
+; Assembly listing for method Program+Cards:Store(Program+Entry[],int,System.Object) (FullOpts)
+; Emitting BLENDED_CODE for generic ARM64 on Apple
+; FullOpts code
+; optimized code
+; fp based frame
+; partially interruptible
+; No PGO data
+
+G_M000_IG01:                ;; offset=0x0000
+            stp     fp, lr, [sp, #-0x10]!
+            mov     fp, sp
+
+G_M000_IG02:                ;; offset=0x0008
+            ldr     w14, [x0, #0x08]
+            cmp     w1, w14
+            bhs     G_M000_IG04
+            ubfiz   x14, x1, #4, #32
+            add     x14, x14, #16
+            add     x14, x0, x14
+            mov     x15, x2
+            bl      CORINFO_HELP_ASSIGN_REF
+
+G_M000_IG03:                ;; offset=0x0028
+            ldp     fp, lr, [sp], #0x10
+            ret     lr
+
+G_M000_IG04:                ;; offset=0x0030
+            bl      CORINFO_HELP_RNGCHKFAIL
+            brk     #0
+
+; Total bytes of code 56

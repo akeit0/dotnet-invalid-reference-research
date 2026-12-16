@@ -1,0 +1,263 @@
+; Assembly listing for method Program:LocalLastUse():bool (FullOpts)
+; Emitting BLENDED_CODE for generic ARM64 on Apple
+; FullOpts code
+; optimized code
+; fp based frame
+; partially interruptible
+; No PGO data
+; 5 inlinees with PGO data; 11 single block inlinees; 0 inlinees without PGO data
+
+G_M000_IG01:                ;; offset=0x0000
+            stp     fp, lr, [sp, #-0x20]!
+            stp     x19, x20, [sp, #0x10]
+            mov     fp, sp
+
+G_M000_IG02:                ;; offset=0x000C
+            movz    x0, #0xD588
+            movk    x0, #0x9BC LSL #16
+            movk    x0, #1 LSL #32
+            mov     x1, #128
+            bl      CORINFO_HELP_NEWARR_1_VC
+            mov     x19, x0
+            movz    x0, #0x8278
+            movk    x0, #0x9DD LSL #16
+            movk    x0, #1 LSL #32
+            bl      CORINFO_HELP_NEWFAST
+            mov     x20, x0
+            mov     x0, x19
+            mov     w1, wzr
+            bl      System.Runtime.InteropServices.GCHandle:_InternalAlloc(System.Object,int):nint
+            cbz     x0, G_M000_IG10
+
+G_M000_IG03:                ;; offset=0x0048
+            str     x0, [x20, #0x08]
+            movz    x0, #0xC020
+            movk    x0, #0x898 LSL #16
+            movk    x0, #1 LSL #32
+            ldr     x0, [x0]
+            cbnz    x0, G_M000_IG11
+
+G_M000_IG04:                ;; offset=0x0060
+            mov     x1, xzr
+
+G_M000_IG05:                ;; offset=0x0064
+            cbnz    x1, G_M000_IG12
+
+G_M000_IG06:                ;; offset=0x0068
+            bl      System.GC:GetMaxGeneration():int
+            movz    x1, #0x53E0
+            movk    x1, #0x9DB LSL #16
+            movk    x1, #1 LSL #32
+            ldr     x1, [x1]
+            blr     x1
+            ldr     x0, [x20, #0x08]
+            and     x0, x0, #-2
+            cbz     x0, G_M000_IG13
+
+G_M000_IG07:                ;; offset=0x008C
+            tbnz    w0, #1, G_M000_IG15
+            ldr     x2, [x0]
+
+G_M000_IG08:                ;; offset=0x0094
+            cmp     x2, #0
+            cset    x0, ne
+
+G_M000_IG09:                ;; offset=0x009C
+            ldp     x19, x20, [sp, #0x10]
+            ldp     fp, lr, [sp], #0x20
+            ret     lr
+
+G_M000_IG10:                ;; offset=0x00A8
+            mov     x0, x19
+            mov     w1, wzr
+            movz    x2, #0x56B0
+            movk    x2, #0x9DB LSL #16
+            movk    x2, #1 LSL #32
+            ldr     x2, [x2]
+            blr     x2
+            b       G_M000_IG03
+
+G_M000_IG11:                ;; offset=0x00C8
+            movz    x0, #0xC020
+            movk    x0, #0x898 LSL #16
+            movk    x0, #1 LSL #32
+            ldr     x1, [x0]
+            mov     x0, x19
+            blr     x1
+            cbz     w0, G_M000_IG04
+            mov     x0, x19
+            movz    x1, #0x56C8
+            movk    x1, #0x9DB LSL #16
+            movk    x1, #1 LSL #32
+            ldr     x1, [x1]
+            blr     x1
+            mov     x1, x0
+            b       G_M000_IG05
+
+G_M000_IG12:                ;; offset=0x0104
+            add     x0, x20, #8
+            movz    x2, #0x56E0
+            movk    x2, #0x9DB LSL #16
+            movk    x2, #1 LSL #32
+            ldr     x2, [x2]
+            blr     x2
+            b       G_M000_IG06
+
+G_M000_IG13:                ;; offset=0x0120
+            mov     w0, wzr
+
+G_M000_IG14:                ;; offset=0x0124
+            ldp     x19, x20, [sp, #0x10]
+            ldp     fp, lr, [sp], #0x20
+            ret     lr
+
+G_M000_IG15:                ;; offset=0x0130
+            and     x0, x0, #-4
+            ldr     x0, [x0]
+            ldr     x1, [x0, #0x10]
+            ldr     x2, [x1]
+            cbnz    x2, G_M000_IG16
+            movz    x1, #0x8410
+            movk    x1, #0x9DD LSL #16
+            movk    x1, #1 LSL #32
+            movz    x2, #0x6DC0
+            movk    x2, #0x9AF LSL #16
+            movk    x2, #1 LSL #32
+            ldr     x2, [x2]
+            blr     x2
+            mov     x2, x0
+
+G_M000_IG16:                ;; offset=0x0168
+            b       G_M000_IG08
+
+; Total bytes of code 364
+
+; Assembly listing for method Program:LocalKeepAlive():bool (FullOpts)
+; Emitting BLENDED_CODE for generic ARM64 on Apple
+; FullOpts code
+; optimized code
+; fp based frame
+; partially interruptible
+; No PGO data
+; 5 inlinees with PGO data; 11 single block inlinees; 0 inlinees without PGO data
+
+G_M000_IG01:                ;; offset=0x0000
+            stp     fp, lr, [sp, #-0x20]!
+            stp     x19, x20, [sp, #0x10]
+            mov     fp, sp
+
+G_M000_IG02:                ;; offset=0x000C
+            movz    x0, #0xD588
+            movk    x0, #0x9BC LSL #16
+            movk    x0, #1 LSL #32
+            mov     x1, #128
+            bl      CORINFO_HELP_NEWARR_1_VC
+            mov     x19, x0
+            movz    x0, #0x8278
+            movk    x0, #0x9DD LSL #16
+            movk    x0, #1 LSL #32
+            bl      CORINFO_HELP_NEWFAST
+            mov     x20, x0
+            mov     x0, x19
+            mov     w1, wzr
+            bl      System.Runtime.InteropServices.GCHandle:_InternalAlloc(System.Object,int):nint
+            cbz     x0, G_M000_IG10
+
+G_M000_IG03:                ;; offset=0x0048
+            str     x0, [x20, #0x08]
+            movz    x0, #0xC020
+            movk    x0, #0x898 LSL #16
+            movk    x0, #1 LSL #32
+            ldr     x0, [x0]
+            cbnz    x0, G_M000_IG11
+
+G_M000_IG04:                ;; offset=0x0060
+            mov     x1, xzr
+
+G_M000_IG05:                ;; offset=0x0064
+            cbnz    x1, G_M000_IG12
+
+G_M000_IG06:                ;; offset=0x0068
+            bl      System.GC:GetMaxGeneration():int
+            movz    x1, #0x53E0
+            movk    x1, #0x9DB LSL #16
+            movk    x1, #1 LSL #32
+            ldr     x1, [x1]
+            blr     x1
+            ldr     x0, [x20, #0x08]
+            and     x0, x0, #-2
+            cbz     x0, G_M000_IG13
+
+G_M000_IG07:                ;; offset=0x008C
+            tbnz    w0, #1, G_M000_IG14
+            ldr     x2, [x0]
+
+G_M000_IG08:                ;; offset=0x0094
+            cmp     x2, #0
+            cset    x0, ne
+
+G_M000_IG09:                ;; offset=0x009C
+            ldp     x19, x20, [sp, #0x10]
+            ldp     fp, lr, [sp], #0x20
+            ret     lr
+
+G_M000_IG10:                ;; offset=0x00A8
+            mov     x0, x19
+            mov     w1, wzr
+            movz    x2, #0x56B0
+            movk    x2, #0x9DB LSL #16
+            movk    x2, #1 LSL #32
+            ldr     x2, [x2]
+            blr     x2
+            b       G_M000_IG03
+
+G_M000_IG11:                ;; offset=0x00C8
+            movz    x0, #0xC020
+            movk    x0, #0x898 LSL #16
+            movk    x0, #1 LSL #32
+            ldr     x1, [x0]
+            mov     x0, x19
+            blr     x1
+            cbz     w0, G_M000_IG04
+            mov     x0, x19
+            movz    x1, #0x56C8
+            movk    x1, #0x9DB LSL #16
+            movk    x1, #1 LSL #32
+            ldr     x1, [x1]
+            blr     x1
+            mov     x1, x0
+            b       G_M000_IG05
+
+G_M000_IG12:                ;; offset=0x0104
+            add     x0, x20, #8
+            movz    x2, #0x56E0
+            movk    x2, #0x9DB LSL #16
+            movk    x2, #1 LSL #32
+            ldr     x2, [x2]
+            blr     x2
+            b       G_M000_IG06
+
+G_M000_IG13:                ;; offset=0x0120
+            mov     x2, xzr
+            b       G_M000_IG08
+
+G_M000_IG14:                ;; offset=0x0128
+            and     x0, x0, #-4
+            ldr     x0, [x0]
+            ldr     x1, [x0, #0x10]
+            ldr     x2, [x1]
+            cbnz    x2, G_M000_IG15
+            movz    x1, #0x8410
+            movk    x1, #0x9DD LSL #16
+            movk    x1, #1 LSL #32
+            movz    x2, #0x6DC0
+            movk    x2, #0x9AF LSL #16
+            movk    x2, #1 LSL #32
+            ldr     x2, [x2]
+            blr     x2
+            mov     x2, x0
+
+G_M000_IG15:                ;; offset=0x0160
+            b       G_M000_IG08
+
+; Total bytes of code 356

@@ -1,0 +1,129 @@
+.NET 10.0.3 osx-arm64 server=False maxGen=2
+gc=2 generation=0 compacted=True collections=1 pin=False gap=False weak5=False
+slot=0 old=12A650980 new=0
+slot=1 old=12A650D80 new=12A64EB60
+slot=2 old=12A651180 new=12A64EF60
+slot=3 old=12A651580 new=12A64F360
+slot=4 old=12A651980 new=12A64F760
+slot=5 old=12A651D80 new=0
+slot=6 old=12A652180 new=0
+slot=7 old=12A652580 new=12A64FB78
+slot=8 old=12A652998 new=12A64FF90
+slot=9 old=12A652D98 new=12A650390
+slot=10 old=12A653198 new=12A650790
+slot=11 old=12A653598 new=12A650B90
+slot=12 old=12A653998 new=12A650F90
+slot=13 old=12A653D98 new=0
+slot=14 old=12A654198 new=12A6513A8
+slot=15 old=12A654598 new=12A6517A8
+slot=16 old=12A6549B0 new=12A651BC0
+slot=17 old=12A654DB0 new=12A651FC0
+gc=2 generation=0 compacted=True collections=1 pin=False gap=False weak5=False ranges=6
+range=0 old=12A64E960 new=12A64E960 length=512
+range=1 old=12A650D80 new=12A64EB60 length=4096
+range=2 old=12A652580 new=12A64FB78 length=1024
+range=3 old=12A652998 new=12A64FF90 length=5120
+range=4 old=12A654198 new=12A6513A8 length=2048
+range=5 old=12A6549B0 new=12A651BC0 length=2072
+slot=1 range=1 offset=0 predicted=12A64EB60 observed=12A64EB60 delta=-8736
+slot=2 range=1 offset=1024 predicted=12A64EF60 observed=12A64EF60 delta=-8736
+slot=3 range=1 offset=2048 predicted=12A64F360 observed=12A64F360 delta=-8736
+slot=4 range=1 offset=3072 predicted=12A64F760 observed=12A64F760 delta=-8736
+slot=7 range=2 offset=0 predicted=12A64FB78 observed=12A64FB78 delta=-10760
+slot=8 range=3 offset=0 predicted=12A64FF90 observed=12A64FF90 delta=-10760
+slot=9 range=3 offset=1024 predicted=12A650390 observed=12A650390 delta=-10760
+slot=10 range=3 offset=2048 predicted=12A650790 observed=12A650790 delta=-10760
+slot=11 range=3 offset=3072 predicted=12A650B90 observed=12A650B90 delta=-10760
+slot=12 range=3 offset=4096 predicted=12A650F90 observed=12A650F90 delta=-10760
+slot=14 range=4 offset=0 predicted=12A6513A8 observed=12A6513A8 delta=-11760
+slot=15 range=4 offset=1024 predicted=12A6517A8 observed=12A6517A8 delta=-11760
+slot=16 range=5 offset=0 predicted=12A651BC0 observed=12A651BC0 delta=-11760
+slot=17 range=5 offset=1024 predicted=12A651FC0 observed=12A651FC0 delta=-11760
+PASS matched=14
+.NET 10.0.3 osx-arm64 server=False maxGen=2
+gc=2 generation=0 compacted=True collections=1 pin=True gap=False weak5=False
+slot=0 old=700004C978 new=0
+slot=1 old=700004CD78 new=700004AB58
+slot=2 old=700004D178 new=700004AF58
+slot=3 old=700004D578 new=700004B358
+slot=4 old=700004D978 new=700004B758
+slot=5 old=700004DD78 new=0
+slot=6 old=700004E178 new=0
+slot=7 old=700004E578 new=700004BB70
+slot=8 old=700004E990 new=700004BF88
+slot=9 old=700004ED90 new=700004ED90
+slot=10 old=700004F190 new=700004F190
+slot=11 old=700004F590 new=700004C3A0
+slot=12 old=700004F990 new=700004C7A0
+slot=13 old=700004FD90 new=0
+slot=14 old=7000050190 new=700004CBB8
+slot=15 old=7000050590 new=700004CFB8
+slot=16 old=70000509A8 new=700004D3D0
+slot=17 old=7000050DA8 new=700004D7D0
+gc=2 generation=0 compacted=True collections=1 pin=True gap=False weak5=False ranges=8
+range=0 old=700004A958 new=700004A958 length=512
+range=1 old=700004CD78 new=700004AB58 length=4096
+range=2 old=700004E578 new=700004BB70 length=1024
+range=3 old=700004E990 new=700004BF88 length=1024
+range=4 old=700004ED90 new=700004ED90 length=2048
+range=5 old=700004F590 new=700004C3A0 length=2048
+range=6 old=7000050190 new=700004CBB8 length=2048
+range=7 old=70000509A8 new=700004D3D0 length=2072
+slot=1 range=1 offset=0 predicted=700004AB58 observed=700004AB58 delta=-8736
+slot=2 range=1 offset=1024 predicted=700004AF58 observed=700004AF58 delta=-8736
+slot=3 range=1 offset=2048 predicted=700004B358 observed=700004B358 delta=-8736
+slot=4 range=1 offset=3072 predicted=700004B758 observed=700004B758 delta=-8736
+slot=7 range=2 offset=0 predicted=700004BB70 observed=700004BB70 delta=-10760
+slot=8 range=3 offset=0 predicted=700004BF88 observed=700004BF88 delta=-10760
+slot=9 range=4 offset=0 predicted=700004ED90 observed=700004ED90 delta=0
+slot=10 range=4 offset=1024 predicted=700004F190 observed=700004F190 delta=0
+slot=11 range=5 offset=0 predicted=700004C3A0 observed=700004C3A0 delta=-12784
+slot=12 range=5 offset=1024 predicted=700004C7A0 observed=700004C7A0 delta=-12784
+slot=14 range=6 offset=0 predicted=700004CBB8 observed=700004CBB8 delta=-13784
+slot=15 range=6 offset=1024 predicted=700004CFB8 observed=700004CFB8 delta=-13784
+slot=16 range=7 offset=0 predicted=700004D3D0 observed=700004D3D0 delta=-13784
+slot=17 range=7 offset=1024 predicted=700004D7D0 observed=700004D7D0 delta=-13784
+PASS matched=14
+.NET 10.0.3 osx-arm64 server=False maxGen=2
+gc=2 generation=0 compacted=True collections=1 pin=True gap=True weak5=False
+slot=0 old=146E50980 new=0
+slot=1 old=146E50D80 new=146E4EB60
+slot=2 old=146E51180 new=146E4EF60
+slot=3 old=146E51580 new=146E4F360
+slot=4 old=146E51980 new=146E4F760
+slot=5 old=146E51D80 new=0
+slot=6 old=146E52180 new=0
+slot=7 old=146E52580 new=146E4FB78
+slot=8 old=146E52998 new=146E4FF90
+slot=9 old=146E52D98 new=146E52D98
+slot=10 old=146E53198 new=0
+slot=11 old=146E53598 new=146E503A8
+slot=12 old=146E53998 new=146E507A8
+slot=13 old=146E53D98 new=0
+slot=14 old=146E54198 new=146E50BC0
+slot=15 old=146E54598 new=146E50FC0
+slot=16 old=146E549B0 new=146E513D8
+slot=17 old=146E54DB0 new=146E517D8
+gc=2 generation=0 compacted=True collections=1 pin=True gap=True weak5=False ranges=8
+range=0 old=146E4E960 new=146E4E960 length=512
+range=1 old=146E50D80 new=146E4EB60 length=4096
+range=2 old=146E52580 new=146E4FB78 length=1024
+range=3 old=146E52998 new=146E4FF90 length=1024
+range=4 old=146E52D98 new=146E52D98 length=1024
+range=5 old=146E53598 new=146E503A8 length=2048
+range=6 old=146E54198 new=146E50BC0 length=2048
+range=7 old=146E549B0 new=146E513D8 length=2072
+slot=1 range=1 offset=0 predicted=146E4EB60 observed=146E4EB60 delta=-8736
+slot=2 range=1 offset=1024 predicted=146E4EF60 observed=146E4EF60 delta=-8736
+slot=3 range=1 offset=2048 predicted=146E4F360 observed=146E4F360 delta=-8736
+slot=4 range=1 offset=3072 predicted=146E4F760 observed=146E4F760 delta=-8736
+slot=7 range=2 offset=0 predicted=146E4FB78 observed=146E4FB78 delta=-10760
+slot=8 range=3 offset=0 predicted=146E4FF90 observed=146E4FF90 delta=-10760
+slot=9 range=4 offset=0 predicted=146E52D98 observed=146E52D98 delta=0
+slot=11 range=5 offset=0 predicted=146E503A8 observed=146E503A8 delta=-12784
+slot=12 range=5 offset=1024 predicted=146E507A8 observed=146E507A8 delta=-12784
+slot=14 range=6 offset=0 predicted=146E50BC0 observed=146E50BC0 delta=-13784
+slot=15 range=6 offset=1024 predicted=146E50FC0 observed=146E50FC0 delta=-13784
+slot=16 range=7 offset=0 predicted=146E513D8 observed=146E513D8 delta=-13784
+slot=17 range=7 offset=1024 predicted=146E517D8 observed=146E517D8 delta=-13784
+PASS matched=13

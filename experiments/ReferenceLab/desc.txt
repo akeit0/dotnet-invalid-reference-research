@@ -1,0 +1,5 @@
+.NET 10.0.3 osx-arm64 server=False maxGen=2
+UIntPtr[] base=24 refs=False
+Object[] base=24 refs=True series=1 offset=16 adjusted=-24
+Entry base=32 refs=True series=1 offset=8 adjusted=-24
+Entry[] base=24 refs=True series=-1 offset=16 pointers=1 skip=8 stride=16
